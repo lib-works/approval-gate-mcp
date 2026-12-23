@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 秘密情報・ローカル設定
+.env
+.env.*
+*.local.json
+.mcp.json
+
+# Office の一時ファイル・バックアップ
+~$*
+*.bak
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+approval-data/
+.approval-gate/
+audit.jsonl
+
+# 公開前チェックリスト(個人のパスや検索語が入るので手元だけに置く)
+PUBLISH_CHECKLIST.md
